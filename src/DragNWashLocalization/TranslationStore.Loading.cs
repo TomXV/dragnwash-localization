@@ -25,6 +25,7 @@ namespace DragNWashLocalization
             ModTranslations.Clear();
             DiscoveredText.Clear();
             AppliedOnce.Clear();
+            TagTolerantMatch.Clear();
             lock (PendingDiscoveredLines)
             {
                 PendingDiscoveredLines.Clear();

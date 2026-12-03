@@ -57,6 +57,7 @@
     <Compile Include="$(PluginSource)CsvReader.cs" Link="Plugin\CsvReader.cs" />
     <Compile Include="$(PluginSource)IgnoreRules.cs" Link="Plugin\IgnoreRules.cs" />
     <Compile Include="$(PluginSource)SafeFile.cs" Link="Plugin\SafeFile.cs" />
+    <Compile Include="$(PluginSource)TagTolerantMatch.cs" Link="Plugin\TagTolerantMatch.cs" />
     <Compile Include="$(PluginSource)TranslationKey.cs" Link="Plugin\TranslationKey.cs" />
     <Compile Include="$(PluginSource)TranslationStore.cs" Link="Plugin\TranslationStore.cs" />
   </ItemGroup>

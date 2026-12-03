@@ -55,6 +55,17 @@ namespace DragNWashLocalization
                 bool translated = TranslationStore.TryGetTranslation(source, out string translation);
                 bool ignored = IgnoreRules.IsIgnored(source);
 
+                // No row for the exact string: the same words with markup or
+                // spaces around them (a button prompt, a font tag) still match.
+                bool loose = false;
+                if (!translated && !ignored && Plugin.TagTolerantMatching != null && Plugin.TagTolerantMatching.Value &&
+                    TagTolerantMatch.TryTranslate(source, LookupExact, out string rebuilt))
+                {
+                    translated = true;
+                    loose = true;
+                    translation = rebuilt;
+                }
+
                 // Every text is checked, not only translated ones: a component that
                 // showed Hebrew may be reused for a name or a number.
                 RightToLeft.Apply(instance, translated ? translation : source);
@@ -62,7 +73,10 @@ namespace DragNWashLocalization
                 if (translated)
                 {
                     context.Text = translation;
-                    TranslationStore.NoteSeenSource(source);
+                    if (!loose)
+                    {
+                        TranslationStore.NoteSeenSource(source);
+                    }
                 }
                 else if (!context.IsRefresh)
                 {
@@ -78,7 +92,7 @@ namespace DragNWashLocalization
                     (translated || !ignored))
                 {
                     Plugin.Log(translated
-                        ? $"[OK] \"{source}\" -> \"{translation}\""
+                        ? $"[{(loose ? "~~" : "OK")}] \"{source}\" -> \"{translation}\""
                         : $"[--] \"{source}\"", LogKind.Text);
                 }
             }
@@ -87,6 +101,11 @@ namespace DragNWashLocalization
                 // A localization failure must not prevent TMP from setting text.
                 Plugin.Log($"[text] Failed to localize text: {ex.Message}", LogKind.Error);
             }
+        }
+
+        private static string LookupExact(string english)
+        {
+            return TranslationStore.TryGetTranslation(english, out string t) ? t : null;
         }
 
         // A component we have already translated reports its translation from
