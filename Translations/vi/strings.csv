@@ -177,9 +177,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,Tuyệt.
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,Này.
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,Hửm?
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,Sao thế?
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,Sao thế?
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,Mình hỏi cậu một câu được không?
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,"Cậu đang hỏi rồi còn gì, sao thế?"
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,Được chứ.
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,"À, phải. Xin lỗi."
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,"Vậy, về... chuyện tình cảm."
@@ -1108,7 +1107,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,phù... Cảm ơn vì
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,Điều đó... Dễ chịu hơn tôi tưởng.
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,Tôi thấy khá hơn nhiều.
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,Tôi... Biết cậu không hỏi.
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,"Nhưng, tôi nghĩ cậu đã dạy tôi một điều."
 line:21c46e75,L12 Alexander,Alexander_4_Outro,4,Kobold,Hả?
@@ -1835,6 +1833,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,Với mình cũng mới...
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,Có lẽ để sau...?
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,"Cậu đang hỏi rồi còn gì, sao thế?"
+d8aa9d9aa58b2da7,UI,,,Alexander,Tôi thấy mình khá sạch sẽ rồi!
 bc1b88907d3b748a,UI,,,UI,Âm thanh
 b3f848c2a09aa9ed,UI,,,UI,Âm lượng nhạc
 de7b57b57b05d020,UI,,,UI,Hiệu ứng âm thanh
@@ -2013,3 +2013,27 @@ e07762a9e9a499f9,UI,,,UI,"Vị trí thanh tiến trình trên màn hình logo: d
 b15b792b2b10eb15,UI,,,UI,Máy đánh chữ
 3049c374deb390aa,UI,,,UI,Cạnh dưới
 6e7534dfb170b186,UI,,,UI,Dưới chữ
+00f7091bfd6c8e3a,UI,,,UI,"Khi nhấn tiếp tục, bạn xác nhận mình đã đủ 18 tuổi
+và chịu trách nhiệm về việc ai có thể nhìn thấy màn hình của bạn."
+5c21be5ac90305e2,UI,,,UI,Tiếp tục?
+5ea5fbe811dbe99a,UI,,,UI,Di chuyển
+89713b9c9c1b8f65,UI,,,UI,Chấp nhận
+c675d5c5df7ad3bd,UI,,,UI,"Trò chơi này có
+<color=red>NỘI DUNG TÌNH DỤC RÕ RÀNG</color>"
+8f9918f963c767af,UI,,,UI,Ô lưu
+ebf2b9cf28808e6e,UI,,,UI,Ô 1
+bc23e19e71895631,UI,,,UI,Ô 2
+bdccc708d9b8afee,UI,,,UI,Ô 3
+e2d0a54968ead24e,UI,,,UI,Xóa
+f0762c4f3bfcd695,UI,,,UI,Bạn chắc chứ?
+333fe041a9dbc3a2,UI,,,UI,Chưa mở khóa gì
+31fbef162594de01,UI,,,UI,Chơi tiếp
+d0b1a869600d2107,UI,,,UI,TÙY CHỌN
+c365f1cb6d8e84e7,UI,,,UI,Mặc định
+1509f561f2416598,UI,,,UI,Lưu
+682377ad30b77f57,UI,,,UI,Âm lượng chung
+5b40bf4ae6c43482,UI,,,UI,Điều khiển ngồi xổm
+92c1cdfdf4cb9cf6,UI,,,UI,Bật
+a8ab3d5805c9214b,UI,,,UI,Gamma
+ca6456daeccf73b1,UI,,,UI,TẠM DỪNG
+6c9e3d76fbc1e730,UI,,,UI,Gỡ kẹt cho kobold

@@ -176,9 +176,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,Massa.
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,Ei.
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,Hm?
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,O que foi?
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,O que foi?
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,Posso te fazer uma pergunta?
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,"Você já tá fazendo, o que foi?"
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,Claro.
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,"Ah, é. Desculpa."
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,"Então, sobre... relacionamentos."
@@ -1094,7 +1093,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,huff... Obrigado por 
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,Isso foi... Mais agradável do que eu esperava.
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,Sinto-me muito melhor.
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,Eu... Sei que isto vem sem aviso.
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,Mas acho que o senhor me ensinou algo.
 5eca8560307cac86,L12 Alexander,Alexander_4_Outro,5,Kobold,Mas o senhor é que é o dragão professor.
@@ -1800,6 +1798,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,Também é novidade pra mim..
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,Talvez mais tarde...?
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,"Você já tá fazendo, o que foi?"
+d8aa9d9aa58b2da7,UI,,,Alexander,Sinto-me deveras limpo!
 bc1b88907d3b748a,UI,,,UI,Áudio
 b3f848c2a09aa9ed,UI,,,UI,Volume da Música
 de7b57b57b05d020,UI,,,UI,Efeitos Sonoros
@@ -1978,3 +1978,27 @@ e07762a9e9a499f9,UI,,,UI,"Onde a barra de progresso fica na tela do logo: ao lon
 b15b792b2b10eb15,UI,,,UI,Máquina de escrever
 3049c374deb390aa,UI,,,UI,Borda inferior
 6e7534dfb170b186,UI,,,UI,Abaixo do texto
+00f7091bfd6c8e3a,UI,,,UI,"Ao continuar, você declara ter 18 anos ou mais
+e ser responsável por quem pode ver sua tela."
+5c21be5ac90305e2,UI,,,UI,Continuar?
+5ea5fbe811dbe99a,UI,,,UI,Navegar
+89713b9c9c1b8f65,UI,,,UI,Aceitar
+c675d5c5df7ad3bd,UI,,,UI,"Este jogo contém
+<color=red>CONTEÚDO SEXUALMENTE EXPLÍCITO</color>"
+8f9918f963c767af,UI,,,UI,Slots de Save
+ebf2b9cf28808e6e,UI,,,UI,Slot 1
+bc23e19e71895631,UI,,,UI,Slot 2
+bdccc708d9b8afee,UI,,,UI,Slot 3
+e2d0a54968ead24e,UI,,,UI,Excluir
+f0762c4f3bfcd695,UI,,,UI,Tem certeza?
+333fe041a9dbc3a2,UI,,,UI,Nada desbloqueado ainda
+31fbef162594de01,UI,,,UI,Continuar
+d0b1a869600d2107,UI,,,UI,OPÇÕES
+c365f1cb6d8e84e7,UI,,,UI,Padrão
+1509f561f2416598,UI,,,UI,Salvar
+682377ad30b77f57,UI,,,UI,Volume Geral
+5b40bf4ae6c43482,UI,,,UI,Controle de Agachar
+92c1cdfdf4cb9cf6,UI,,,UI,Ativado
+a8ab3d5805c9214b,UI,,,UI,Gama
+ca6456daeccf73b1,UI,,,UI,PAUSA
+6c9e3d76fbc1e730,UI,,,UI,Desprender o Kobold

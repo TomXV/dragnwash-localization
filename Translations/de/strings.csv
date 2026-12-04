@@ -176,9 +176,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,Super.
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,Hey.
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,Hm?
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,Was gibt's?
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,Was gibt's?
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,Darf ich dich was fragen?
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,"Tust du doch schon, was gibt's?"
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,Klar.
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,"Oh, stimmt. Sorry."
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,"Also, was... Beziehungen angeht."
@@ -1094,7 +1093,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,Puh... Ich danke Ihne
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,Das war... schöner als erwartet.
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,Ich fühle mich viel besser.
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,"Ich... weiß, das kommt unaufgefordert."
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,"Aber ich glaube, Sie haben mir etwas beigebracht."
 5eca8560307cac86,L12 Alexander,Alexander_4_Outro,5,Kobold,Aber Sie sind doch der Lehrerdrache.
@@ -1801,6 +1799,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,Für mich ist es auch neu...
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,Vielleicht später...?
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,"Tust du doch schon, was gibt's?"
+d8aa9d9aa58b2da7,UI,,,Alexander,Ich fühle mich recht sauber!
 bc1b88907d3b748a,UI,,,UI,Audio
 b3f848c2a09aa9ed,UI,,,UI,Musiklautstärke
 de7b57b57b05d020,UI,,,UI,Soundeffekte
@@ -1979,3 +1979,27 @@ e07762a9e9a499f9,UI,,,UI,Wo der Fortschrittsbalken auf dem Logo-Bildschirm sitzt
 b15b792b2b10eb15,UI,,,UI,Schreibmaschine
 3049c374deb390aa,UI,,,UI,Unterer Rand
 6e7534dfb170b186,UI,,,UI,Unter dem Text
+00f7091bfd6c8e3a,UI,,,UI,"Mit „Weiter“ bestätigst du, dass du mindestens 18 Jahre alt bist
+und dafür verantwortlich bist, wer deinen Bildschirm sehen kann."
+5c21be5ac90305e2,UI,,,UI,Fortfahren?
+5ea5fbe811dbe99a,UI,,,UI,Navigieren
+89713b9c9c1b8f65,UI,,,UI,Akzeptieren
+c675d5c5df7ad3bd,UI,,,UI,"Dieses Spiel enthält
+<color=red>SEXUELL EXPLIZITE INHALTE</color>"
+8f9918f963c767af,UI,,,UI,Speicherplätze
+ebf2b9cf28808e6e,UI,,,UI,Platz 1
+bc23e19e71895631,UI,,,UI,Platz 2
+bdccc708d9b8afee,UI,,,UI,Platz 3
+e2d0a54968ead24e,UI,,,UI,Löschen
+f0762c4f3bfcd695,UI,,,UI,Bist du sicher?
+333fe041a9dbc3a2,UI,,,UI,Noch nichts freigeschaltet
+31fbef162594de01,UI,,,UI,Weiterspielen
+d0b1a869600d2107,UI,,,UI,OPTIONEN
+c365f1cb6d8e84e7,UI,,,UI,Standard
+1509f561f2416598,UI,,,UI,Speichern
+682377ad30b77f57,UI,,,UI,Gesamtlautstärke
+5b40bf4ae6c43482,UI,,,UI,Ducken-Steuerung
+92c1cdfdf4cb9cf6,UI,,,UI,Aktiviert
+a8ab3d5805c9214b,UI,,,UI,Gamma
+ca6456daeccf73b1,UI,,,UI,PAUSE
+6c9e3d76fbc1e730,UI,,,UI,Kobold befreien

@@ -176,9 +176,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,太好了。
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,嘿。
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,嗯？
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,怎麼了？
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,怎麼了？
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,我能問你個問題嗎？
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,您已經在問了，怎麼了？
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,請說。
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,喔，對。抱歉。
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,就是……關於感情。
@@ -1102,7 +1101,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,呼……謝過閣下
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,那……比在下預想的更舒服。
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,在下感覺好多了。
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,在下……知道此言有些突兀。
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,但在下以為，閣下教會了在下一些東西。
 5eca8560307cac86,L12 Alexander,Alexander_4_Outro,5,Kobold,可您才是當老師的龍呀。
@@ -1817,6 +1815,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,對我來說也是新的…�
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,也許以後……？
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,您已經在問了，怎麼了？
+d8aa9d9aa58b2da7,UI,,,Alexander,在下感覺相當潔淨！
 bc1b88907d3b748a,UI,,,UI,音訊
 b3f848c2a09aa9ed,UI,,,UI,音樂音量
 de7b57b57b05d020,UI,,,UI,音效
@@ -1995,3 +1995,27 @@ e07762a9e9a499f9,UI,,,UI,進度列在標誌畫面上的位置：視窗的底邊�
 b15b792b2b10eb15,UI,,,UI,打字機
 3049c374deb390aa,UI,,,UI,底邊
 6e7534dfb170b186,UI,,,UI,文字下方
+00f7091bfd6c8e3a,UI,,,UI,"繼續即表示你已年滿18歲，
+並對誰能看到你的螢幕負責。"
+5c21be5ac90305e2,UI,,,UI,要繼續嗎？
+5ea5fbe811dbe99a,UI,,,UI,移動
+89713b9c9c1b8f65,UI,,,UI,同意
+c675d5c5df7ad3bd,UI,,,UI,"本遊戲包含
+<color=red>露骨的色情內容</color>"
+8f9918f963c767af,UI,,,UI,存檔欄位
+ebf2b9cf28808e6e,UI,,,UI,欄位 1
+bc23e19e71895631,UI,,,UI,欄位 2
+bdccc708d9b8afee,UI,,,UI,欄位 3
+e2d0a54968ead24e,UI,,,UI,刪除
+f0762c4f3bfcd695,UI,,,UI,確定嗎？
+333fe041a9dbc3a2,UI,,,UI,尚未解鎖任何內容
+31fbef162594de01,UI,,,UI,繼續遊戲
+d0b1a869600d2107,UI,,,UI,設定
+c365f1cb6d8e84e7,UI,,,UI,恢復預設
+1509f561f2416598,UI,,,UI,儲存
+682377ad30b77f57,UI,,,UI,主音量
+5b40bf4ae6c43482,UI,,,UI,蹲下操作
+92c1cdfdf4cb9cf6,UI,,,UI,已啟用
+a8ab3d5805c9214b,UI,,,UI,伽瑪
+ca6456daeccf73b1,UI,,,UI,暫停
+6c9e3d76fbc1e730,UI,,,UI,讓狗頭人脫困

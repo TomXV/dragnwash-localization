@@ -183,9 +183,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,Harika.
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,Hey.
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,Hm?
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,Naber?
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,Naber?
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,Sana bir soru sorabilir miyim?
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,"Zaten sormuş oldun, her şey yolunda mı?"
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,Olur.
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,"Oh, doğru. Pardon."
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,"Şey, ilişkilerlerde... ."
@@ -1162,7 +1161,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,Huff... Bunun için t
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,Beklediğimden... Çok daha hoştu.
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,Çok daha iyi hissediyorum.
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,Şey... biliyorum bu biraz ani olacak ama
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,sanırım bana bir şey öğrettin.
 line:21c46e75,L12 Alexander,Alexander_4_Outro,4,Kobold,Oh?
@@ -1970,6 +1968,8 @@ dc2099e76df820a2,Unused,Start,22,Start,Test line 16
 add98a1ef99b1290,Unused,Start,24,Start,Test line 18
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,"Zaten sormuş oldun, her şey yolunda mı?"
+d8aa9d9aa58b2da7,UI,,,Alexander,Kendimi epey temiz hissediyorum!
 fe199528850a4e24,UI,,,UI,Kaldır
 74a883a037bc227f,UI,,,UI,Ayarlar
 130011756125313c,UI,,,UI,Açık
@@ -2145,3 +2145,26 @@ e33072d0f0267e46,UI,,,UI,"Tells mods which line of dialogue or option is about t
 8011d40f3e21c751,UI,,,UI,"Point size glyphs are rasterized at for the fallback fonts. Higher is sharper. Glyphs are rasterized when a mod prepares its text, usually at startup, so raising this costs loading time rather than performance during play."
 dabd3aff769f07eb,UI,,,UI,<
 62b67e1f685b7fef,UI,,,UI,>
+00f7091bfd6c8e3a,UI,,,UI,"Devam ederek 18 yaşından büyük olduğunu
+ve ekranını kimlerin görebileceğinden sorumlu olduğunu beyan etmiş olursun."
+5c21be5ac90305e2,UI,,,UI,Devam edilsin mi?
+5ea5fbe811dbe99a,UI,,,UI,Gezin
+89713b9c9c1b8f65,UI,,,UI,Kabul et
+c675d5c5df7ad3bd,UI,,,UI,"Bu oyun
+<color=red>AÇIK CİNSEL İÇERİK</color> barındırır"
+8f9918f963c767af,UI,,,UI,Kayıt Yuvaları
+ebf2b9cf28808e6e,UI,,,UI,Yuva 1
+bc23e19e71895631,UI,,,UI,Yuva 2
+bdccc708d9b8afee,UI,,,UI,Yuva 3
+e2d0a54968ead24e,UI,,,UI,Sil
+f0762c4f3bfcd695,UI,,,UI,Emin misin?
+333fe041a9dbc3a2,UI,,,UI,Henüz açılan bir şey yok
+31fbef162594de01,UI,,,UI,Devam Et
+d0b1a869600d2107,UI,,,UI,AYARLAR
+c365f1cb6d8e84e7,UI,,,UI,Varsayılan
+1509f561f2416598,UI,,,UI,Kaydet
+682377ad30b77f57,UI,,,UI,Ana Ses
+5b40bf4ae6c43482,UI,,,UI,Çömelme Kontrolü
+a8ab3d5805c9214b,UI,,,UI,Gama
+ca6456daeccf73b1,UI,,,UI,DURAKLATILDI
+6c9e3d76fbc1e730,UI,,,UI,Kobold'u Kurtar

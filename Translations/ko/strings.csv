@@ -176,9 +176,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,고마워.
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,저기.
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,네?
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,무슨 일이신가요?
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,무슨 일이신가요?
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,뭐 하나 물어봐도 돼?
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,이미 물어보고 계신걸요. 어떤건가요?
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,그럼요.
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,"아, 그러네. 미안."
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,그러니까... 연애 말인데.
@@ -1104,7 +1103,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,후우... 고맙습�
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,이건... 예상보다 좋네요.
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,한결 나아진 기분입니다.
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,제가... 뜬금없다는 건 아는데요.
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,"하지만, 당신이 제게 무언가를 가르쳐 주신 것 같습니다."
 5eca8560307cac86,L12 Alexander,Alexander_4_Outro,5,Kobold,하지만 알렉산더는 선생님 드래곤이잖아요.
@@ -1826,6 +1824,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,나도 처음이야...
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,나중에 어쩌면...?
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,이미 물어보고 계신걸요. 어떤건가요?
+d8aa9d9aa58b2da7,UI,,,Alexander,제법 개운해진 기분입니다!
 bc1b88907d3b748a,UI,,,UI,오디오
 b3f848c2a09aa9ed,UI,,,UI,음악 볼륨
 de7b57b57b05d020,UI,,,UI,효과음
@@ -2004,3 +2004,27 @@ e07762a9e9a499f9,UI,,,UI,로고 화면에서 진행 막대를 두는 위치: 창
 b15b792b2b10eb15,UI,,,UI,타자기
 3049c374deb390aa,UI,,,UI,아래쪽 가장자리
 6e7534dfb170b186,UI,,,UI,글자 아래
+00f7091bfd6c8e3a,UI,,,UI,"계속하면 18세 이상이며,
+화면을 누가 볼 수 있는지에 대한 책임이 본인에게 있음에 동의하는 것으로 간주됩니다."
+5c21be5ac90305e2,UI,,,UI,계속하시겠습니까?
+5ea5fbe811dbe99a,UI,,,UI,이동
+89713b9c9c1b8f65,UI,,,UI,동의
+c675d5c5df7ad3bd,UI,,,UI,"이 게임에는
+<color=red>노골적인 성적 콘텐츠</color>가 포함되어 있습니다"
+8f9918f963c767af,UI,,,UI,세이브 슬롯
+ebf2b9cf28808e6e,UI,,,UI,슬롯 1
+bc23e19e71895631,UI,,,UI,슬롯 2
+bdccc708d9b8afee,UI,,,UI,슬롯 3
+e2d0a54968ead24e,UI,,,UI,삭제
+f0762c4f3bfcd695,UI,,,UI,정말입니까?
+333fe041a9dbc3a2,UI,,,UI,아직 해금된 항목이 없습니다
+31fbef162594de01,UI,,,UI,이어하기
+d0b1a869600d2107,UI,,,UI,옵션
+c365f1cb6d8e84e7,UI,,,UI,기본값으로
+1509f561f2416598,UI,,,UI,저장
+682377ad30b77f57,UI,,,UI,마스터 볼륨
+5b40bf4ae6c43482,UI,,,UI,웅크리기 조작
+92c1cdfdf4cb9cf6,UI,,,UI,사용
+a8ab3d5805c9214b,UI,,,UI,감마
+ca6456daeccf73b1,UI,,,UI,일시 정지
+6c9e3d76fbc1e730,UI,,,UI,코볼트 끼임 해제

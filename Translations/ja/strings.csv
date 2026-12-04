@@ -173,9 +173,8 @@ a386908e3024f35e,L04 Ryan,Ryan_2_intro,20,Ryan,助かるよ。
 # --- progress: Ryan_2_required ---
 580684f8909e025d,L04 Ryan,Ryan_2_required,1,Ryan,ねえ。
 b4eff799a0271863,L04 Ryan,Ryan_2_required,2,Kobold,ん？
-fad448038cd06268,L04 Ryan,Ryan_2_required,3,Kobold,どうしました？
+line:866cd495,L04 Ryan,Ryan_2_required,3,Kobold,どうしました？
 a1dd2ff2d1ef6beb,L04 Ryan,Ryan_2_required,4,Ryan,ひとつ聞いてもいい？
-2acd4405a7f14ae3,L04 Ryan,Ryan_2_required,5,Kobold,もう聞いてますよ、どうしました？
 c10c037156053bfe,L04 Ryan,Ryan_2_required,6,Kobold,どうぞ。
 4f6d869aa239596c,L04 Ryan,Ryan_2_required,7,Ryan,あ、そっか。ごめん。
 0fa0dff561f86016,L04 Ryan,Ryan_2_required,8,Ryan,その……恋愛のことなんだけど。
@@ -1104,7 +1103,6 @@ ed6a9612f44b19ea,L12 Alexander,Alexander_4_Cum,1,Alexander,はぁ……感謝い
 # --- mount_finish: Alexander_4_Mount_Finish ---
 76527d719ccc95a3,L12 Alexander,Alexander_4_Mount_Finish,1,Alexander,今のは……思っていたより心地よかったですな。
 # --- outro: Alexander_4_Outro ---
-35278dc46019f9b9,L12 Alexander,Alexander_4_Outro,1,Alexander,だいぶ気分が良くなりました。
 5547ec33b10091a2,L12 Alexander,Alexander_4_Outro,2,Alexander,その……唐突なのは承知しております。
 3ce3dec2bd740757,L12 Alexander,Alexander_4_Outro,3,Alexander,ですが、貴殿は私に何かを教えてくださったように思うのです。
 line:21c46e75,L12 Alexander,Alexander_4_Outro,4,Kobold,え？
@@ -1831,6 +1829,8 @@ ff152503516900ee,Unused,RyanMuddy_SmallTalk,6,Ryan,僕も初めてなんだ…�
 f3f18c2eea794920,Unused,Ryan_3_wont_use_mount,2,Ryan,また今度……かな？
 
 # ===== UI and other text (not part of the dialogue script) =====
+7ec44c2c34aa108f,UI,,,Kobold,もう聞いてますよ、どうしました？
+d8aa9d9aa58b2da7,UI,,,Alexander,ずいぶん清潔になった気分です！
 bc1b88907d3b748a,UI,,,UI,オーディオ
 b3f848c2a09aa9ed,UI,,,UI,音楽音量
 de7b57b57b05d020,UI,,,UI,効果音
@@ -2009,3 +2009,27 @@ e07762a9e9a499f9,UI,,,UI,ロゴの画面で、進み具合のバーをどこに�
 b15b792b2b10eb15,UI,,,UI,タイプライター
 3049c374deb390aa,UI,,,UI,下の端
 6e7534dfb170b186,UI,,,UI,文字の下
+00f7091bfd6c8e3a,UI,,,UI,"続行すると、あなたが18歳以上であり、
+画面を誰が見られるかに責任を持つことに同意したものとみなされます。"
+5c21be5ac90305e2,UI,,,UI,続けますか？
+5ea5fbe811dbe99a,UI,,,UI,移動
+89713b9c9c1b8f65,UI,,,UI,同意する
+c675d5c5df7ad3bd,UI,,,UI,"このゲームには
+<color=red>性的に露骨な表現</color>が含まれます"
+8f9918f963c767af,UI,,,UI,セーブスロット
+ebf2b9cf28808e6e,UI,,,UI,スロット1
+bc23e19e71895631,UI,,,UI,スロット2
+bdccc708d9b8afee,UI,,,UI,スロット3
+e2d0a54968ead24e,UI,,,UI,削除
+f0762c4f3bfcd695,UI,,,UI,よろしいですか？
+333fe041a9dbc3a2,UI,,,UI,まだ解放されたものはありません
+31fbef162594de01,UI,,,UI,続きから
+d0b1a869600d2107,UI,,,UI,オプション
+c365f1cb6d8e84e7,UI,,,UI,初期設定に戻す
+1509f561f2416598,UI,,,UI,保存
+682377ad30b77f57,UI,,,UI,全体音量
+5b40bf4ae6c43482,UI,,,UI,しゃがみ操作
+92c1cdfdf4cb9cf6,UI,,,UI,有効
+a8ab3d5805c9214b,UI,,,UI,ガンマ
+ca6456daeccf73b1,UI,,,UI,ポーズ
+6c9e3d76fbc1e730,UI,,,UI,コボルドの引っかかりを解除
