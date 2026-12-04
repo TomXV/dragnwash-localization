@@ -56,6 +56,7 @@ namespace DragNWashLocalization
         internal static ConfigEntry<bool> HotReloadTranslations;
         internal static ConfigEntry<bool> TranslatePictures;
         internal static ConfigEntry<bool> TranslationsFromOtherMods;
+        internal static ConfigEntry<bool> TagTolerantMatching;
         internal static string PluginDirectory;
 
         private static Plugin _instance;
@@ -157,6 +158,12 @@ namespace DragNWashLocalization
                 "HotReloadTranslations",
                 true,
                 "Reload the current language's strings.csv when it is saved and apply it on screen without restarting the game.");
+
+            TagTolerantMatching = Config.Bind(
+                "General",
+                "TagTolerantMatching",
+                true,
+                "When a text has no translation of its own but the same words do, translate the words and keep the markup around them (button prompt icons, font and colour tags, extra spaces). Text the game reworded is still untranslated. Turn off to translate exact matches only.");
 
             TranslatePictures = Config.Bind(
                 "General",
